@@ -1,0 +1,11 @@
+{
+    "name": "Python & MySQL Dev Container",
+    "build": {
+        "dockerfile": "Dockerfile"
+    },
+    "extensions": [
+        "ms-python.python"
+    ],
+    "forwardPorts": [3306],
+    "postCreateCommand": "sudo service mysql start"
+}
